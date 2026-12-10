@@ -11,7 +11,7 @@ export MBK_OUT_PH=ap
 
 echo "=== [1/5] sintese logica (vasy -> boom -> boog -> loon) ==="
 vasy -V -I vhdl -a cofre
-boom -A -d 100 cofre cofre_boom
+boom -A -d 50 cofre cofre_boom
 boog -x 0 cofre_boom cofre_boog
 loon -x 0 cofre_boog cofre_loon
 
