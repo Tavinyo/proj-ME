@@ -1,6 +1,5 @@
 -- cofre de senha dinamica (rolling code) - 4 bits
 -- projeto final de introducao a microeletronica - ufpb
--- gustavo antonio sales estevao (tavinyo)
 
 library ieee;
 use ieee.std_logic_1164.all;
