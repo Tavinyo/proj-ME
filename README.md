@@ -210,7 +210,11 @@ proj-ME/
 O script `demo.sh` executa toda a cadeia *Top-Down* do zero — síntese lógica, otimização de atraso, simulação funcional e temporal, posicionamento/roteamento do núcleo, extração física e geração do *Pad Ring*:
 
 ```bash
-git clone [https://github.com/Tavinyo/proj-ME.git](https://github.com/Tavinyo/proj-ME.git)
+git clone https://github.com/Tavinyo/proj-ME.git
 cd proj-ME
 chmod +x demo.sh
 ./demo.sh
+```
+Para executar todo o fluxo e já abrir as janelas gráficas de visualização ao final:
+```bash
+./demo.sh --gui
