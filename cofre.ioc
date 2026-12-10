@@ -1,0 +1,19 @@
+TOP (
+  (IOPIN rst.0);
+  (IOPIN try.0);
+  (IOPIN clk.0);
+  (IOPIN opn.0);
+  (IOPIN lck.0);
+)
+LEFT (
+  (IOPIN din(0).0);
+  (IOPIN din(1).0);
+  (IOPIN din(2).0);
+  (IOPIN din(3).0);
+)
+RIGHT (
+  (IOPIN code(0).0);
+  (IOPIN code(1).0);
+  (IOPIN code(2).0);
+  (IOPIN code(3).0);
+)
