@@ -218,3 +218,6 @@ chmod +x demo.sh
 Para executar todo o fluxo e já abrir as janelas gráficas de visualização ao final:
 ```bash
 ./demo.sh --gui
+```
+
+**Uso de ferramentas de apoio:** Ferramentas de IA generativa foram utilizadas como apoio na revisão de sintaxe (VHDL, genpat e genlib), automação de scripts e organização da documentação. Toda a execução do fluxo Top-Down, depuração de layout, simulação e validação no Alliance CAD foi conduzida e verificada pelo autor.
