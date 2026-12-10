@@ -185,8 +185,8 @@ proj-ME/
 ├── cofre.ioc                  # Posicao dos pinos nas bordas do nucleo
 ├── cofre_chip.c               # Netlist estrutural do chip completo (genlib)
 ├── cofre_chip.rin             # Posicao dos 17 pads e largura das trilhas (ring)
-├── img/                       # Prints (xsch, xpat, Graal core e chip completo)
-├── slides/                    # Slides da apresentacao (.pptx e .pdf)
+├── imgs/                      # Prints (xsch, xpat, Graal core e chip completo)
+├── slide/                     # Slide para apresentação
 └── README.md                  # Este arquivo
 ```
 
