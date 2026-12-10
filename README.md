@@ -5,7 +5,7 @@ Projeto final de **Introdução à Microeletrônica**, com o Prof. Hugo L. D. de
 
 A ideia aqui foi fazer o fluxo **Top-Down** inteiro de um chip digital de 4 bits: sair do VHDL comportamental, passar pela síntese lógica, gerar o layout físico com **Pad Ring** e validar tudo até bater **0 erros no DRuC** e na simulação pós-layout.
 
-![Chip Completo no Graal](img/chip_completo.png)
+![Chip Completo no Graal](imgs/chip_completo.png)
 
 ---
 
@@ -73,7 +73,7 @@ loon -x 0 cofre_boog cofre_loon
 xsch -l cofre_loon
 ```
 
-![Esquemático pós-loon no xsch](img/xsch_cofre_loon.png)
+![Esquemático pós-loon no xsch](imgs/xsch_cofre_loon.png)
 
 #### `boog` vs `loon`: o `loon` piorou o atraso? (Spoiler: não)
 
@@ -117,7 +117,7 @@ asimut cofre_loon teste res_loon
 xpat -l res_loon
 ```
 
-![Formas de onda no xpat](img/xpat_res_loon.png)
+![Formas de onda no xpat](imgs/xpat_res_loon.png)
 
 ---
 
@@ -141,7 +141,7 @@ cougar cofre_core cofre_core_ext
 asimut cofre_core_ext teste res_fisico
 ```
 
-![Layout físico do núcleo](img/core_graal.png)
+![Layout físico do núcleo](imgs/core_graal.png)
 
 ---
 
