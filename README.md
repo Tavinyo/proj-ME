@@ -13,7 +13,7 @@ A ideia aqui foi fazer o fluxo **Top-Down** inteiro de um chip digital de 4 bits
 
 Senha fixa tem um problema óbvio: se alguém descobrir ou interceptar uma vez, entra pra sempre (o famoso *replay attack*).
 
-Pra fugir disso, sistemas reais — tipo chave de carro, portão eletrônico e token de banco — usam **Rolling Code**. A cada acesso válido, um gerador pseudo-aleatório troca a senha automaticamente. Se alguém tentar reutilizar o código antigo, já era: ele não vale mais.
+Pra fugir disso, sistemas reais (tipo chave de carro, portão eletrônico e token de banco) usam **Rolling Code**. A cada acesso válido, um gerador pseudo-aleatório troca a senha automaticamente. Se alguém tentar reutilizar o código antigo, já era: ele não vale mais.
 
 ---
 
