@@ -198,3 +198,19 @@ proj-ME/
 - **Aumentar o LFSR:** subir de 4 bits pra 16 ou 32 bits (sair de 15 combinações pra mais de 4 bilhões) e colocar um pino de `load_seed`.
 - **Detector de borda no `try`:** evitar que segurar o botão físico por mais de um ciclo de clock dispare várias tentativas seguidas e trave o cofre sem querer.
 - **Simulação analógica no SPICE:** extrair capacitâncias parasitas (`cougar -t -ac`) e rodar simulação transiente no SPICE Opus ($V_{DD} = 1{,}8\text{ V}$, BSIM `level=54`).
+
+---
+
+## Como rodar o projeto
+
+### Pré-requisitos
+É preciso ter o pacote **Alliance CAD** instalado com as bibliotecas padrão `sxlib` e `padlib` configuradas no ambiente (como na VM padrão da disciplina).
+
+### Execução automática
+O script `demo.sh` executa toda a cadeia *Top-Down* do zero — síntese lógica, otimização de atraso, simulação funcional e temporal, posicionamento/roteamento do núcleo, extração física e geração do *Pad Ring*:
+
+```bash
+git clone [https://github.com/Tavinyo/proj-ME.git](https://github.com/Tavinyo/proj-ME.git)
+cd proj-ME
+chmod +x demo.sh
+./demo.sh
