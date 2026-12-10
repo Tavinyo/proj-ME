@@ -2,5 +2,5 @@
 west  (p_din0 p_din1 p_din2 p_din3)
 east  (p_code0 p_code1 p_code2 p_code3)
 north (p_rst p_try p_clk p_opn p_lck)
-south (p_vddick0 p_vddeck0 p_vssick0 p_vsseck0)
+south (p_vddeck0 p_vddick0 p_vssick0 p_vsseck0)
 width (vss 120 vdd 120)
